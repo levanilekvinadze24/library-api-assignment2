@@ -218,6 +218,20 @@ curl -u user:user123 -H "Content-Type: application/json" -d "{\"firstName\":\"Ni
 #  "validationErrors":{"lastName":"გვარი უნდა შედგებოდეს 2-დან 50 სიმბოლომდე","email":"ელფოსტის ფორმატი არასწორია"}}
 ```
 
+### Screenshots
+
+Georgian status message (`/api/status?lang=ka`):
+
+![Status in Georgian](docs/status-ka.png)
+
+English status message (`/api/status?lang=en`):
+
+![Status in English](docs/status-en.png)
+
+Localized 404 error (`/api/books/99999?lang=ka`):
+
+![404 error in Georgian](docs/error-ka.png)
+
 ---
 
 ## 6. Requirement checklist
