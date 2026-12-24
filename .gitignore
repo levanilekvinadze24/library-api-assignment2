@@ -1,0 +1,18 @@
+target/
+uploads/*
+!uploads/.gitkeep
+*.log
+logs/
+
+### IntelliJ IDEA ###
+.idea/
+*.iml
+out/
+
+### VS Code ###
+.vscode/
+
+### OS ###
+.DS_Store
+Thumbs.db
+build-log.txt
